@@ -444,7 +444,7 @@ if (!reduce.matches) document.documentElement.classList.add('motion');
   const st = $('#sticker'), d = $('#days'), l = $('#dlabel');
   if (days > 1) { d.textContent = days; l.textContent = 'sleeps to go'; }
   else if (days === 1) { d.textContent = '1'; l.textContent = 'sleep to go'; }
-  else if (days === 0) { d.textContent = 'Tonight!'; d.style.fontSize = '19px'; l.textContent = "it's party time"; }
+  else if (days === 0) { d.textContent = 'Today'; d.style.fontSize = '22px'; l.textContent = 'party night!'; }
   else st.hidden = true;
 }
 
